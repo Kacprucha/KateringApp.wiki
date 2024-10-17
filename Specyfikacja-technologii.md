@@ -8,7 +8,8 @@ DaisyUi?
 Keycloak-client
 
 # Backend
-TODO
+Spring Boot
+Keycloak
 
 # Baza danych
 TODO
