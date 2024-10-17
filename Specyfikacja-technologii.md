@@ -13,7 +13,9 @@ Spring Boot
 Keycloak
 
 # Baza danych
-TODO
+H2
+
+PostgreSQL
 
 # CI/CD
 TODO
