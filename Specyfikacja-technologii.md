@@ -1,7 +1,10 @@
 # Frontend
 Angular
+
 TailwindCss
+
 DaisyUi? 
+
 Keycloak-client
 
 # Backend
