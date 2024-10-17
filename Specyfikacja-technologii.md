@@ -1,5 +1,8 @@
 # Frontend
-TODO
+Angular
+TailwindCss
+DaisyUi? 
+Keycloak-client
 
 # Backend
 TODO
