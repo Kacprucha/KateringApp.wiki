@@ -1,1 +1,0 @@
-Model struktury logicznej systemu:
