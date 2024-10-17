@@ -1,1 +1,1 @@
-# Model struktury logicznej systemu:
+# Model struktury logicznej systemu
