@@ -1,11 +1,10 @@
 # Model struktury logicznej systemu
 
-## Frontend - klient (v 1.0.0)
-![image](https://github.com/user-attachments/assets/60e0c1e6-7102-465e-932b-f183adf04b70)
+## Frontend - klient (v 1.0.1)
+![image](https://github.com/user-attachments/assets/12c3722b-7dbb-4ed2-b6e7-40130187eab9)
 
-## Frontend - firma kateringowa (v 1.0.0)
-![image](https://github.com/user-attachments/assets/5e5321a0-18ee-4d7f-a29d-78f37e9ccdff)
+## Frontend - firma kateringowa (v 1.0.1)
+![image](https://github.com/user-attachments/assets/5dacf9fb-5f3b-4901-af80-be00a36816ba)
 
-## Backend (v 1.0.0)
-![image](https://github.com/user-attachments/assets/3d239fc0-4471-4ec2-9bd1-27d50820b12a)
-
+## Backend (v 1.0.1)
+![image](https://github.com/user-attachments/assets/d09e199e-b7f2-4579-a248-0c25bb40e2c4)
