@@ -18,4 +18,4 @@ H2
 PostgreSQL
 
 # CI/CD
-TODO
+GitHub Actions
