@@ -1,6 +1,6 @@
 # Model specyfikacji interfejsów
-## Frontend (v 1.0.0)
-![image](https://github.com/user-attachments/assets/8bd79b3c-462f-4f0e-8c5e-bc77462bcb33)
+## Frontend (v 1.0.1)
+![image](https://github.com/user-attachments/assets/c5514f73-e51e-41bb-9f51-8e46cc0cead0)
 
-## Backend (v 1.0.0)
-![image](https://github.com/user-attachments/assets/a7282de0-642e-465d-9acd-2af1af83a921)
+## Backend (v 1.0.1)
+![image](https://github.com/user-attachments/assets/2e68d220-a360-4799-b08d-50a21519d6ce)
