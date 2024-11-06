@@ -1,4 +1,4 @@
-# Iteracaj I
+# Iteraccja I
 ## 1. Rejestracja klienta
 **Opis testu:** Weryfikacja czy system umożliwia rejestrację nowego użytkownika typu klient.
 
@@ -67,7 +67,7 @@
   - **Pozytywny wynik:** Użytkownik został przeniesiony do listy posiłków.
   - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku lub widok nie jest przeznczony dla firmy kateringowej.
 
-## 6. Złożenie zamówienia
+## 6. Złożenie zamówienia (klient)
 **Opis testu:** Weryfikacja czy system umożliwia złożenie zamówienia przez klienta.
 
 - **Kroki:**
@@ -80,6 +80,68 @@
   7. Kliknij przycisk złóż zamówienie.
   8. Uzupełnij formularz płatności
   9. Kliknij przycisk "Opłać zamówienie"
+  10. Sprawdź status zamówienia
 - **Miara testu:**
   - **Pozytywny wynik:** System poprawnie zapisał zamówienie i przetworzył płatność - zamówienie otrzymało status "Złożone"
   - **Negatywny wynik:** Składanie zamówienia lub przetwarzanie płatności zakończyło się błędem
+
+## 7. Wyświetlenie listy zamówień (klient i firma kateringowa)
+**Opis testu:** Weryfikacja czy system umożliwia klientowi wyświetlenie listy swoich zamówień.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguj się na swoje konto (klienta lub firmy kateringowej)..
+  3. Wybierz z kokpitu przycisk "Moje zamówienia".
+  4. Sprawdź, czy system przeniósł Cię do widoku listy twoich zamówień.
+
+- **Miara testu:**
+  - **Pozytywny wynik:** Użytkownik został przeniesiony do listy swoich zamówień i widzi poprawnie wyświetlone zamówienia.
+  - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, widok jest pusty pomimo istniejących zamówień, lub widok zawiera zamówienia innych użytkowników.
+
+## 8. Wyświetlenie szczegółów zamówienia (klient i firma kateringowa)
+**Opis testu:** Weryfikacja czy system umożliwia użytkownikowi wyświetlenie szczegółów wybranego zamówienia.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguj się na swoje konto (klienta lub firmy kateringowej).
+  3. Przejdź do listy zamówień.
+  4. Wybierz zamówienie z listy.
+  5. Sprawdź, czy system przeniósł Cię do widoku szczegółów zamówienia.
+
+- **Miara testu:**
+  - **Pozytywny wynik:** Użytkownik został przeniesiony do widoku szczegółów zamówienia i widzi poprawnie wyświetlone informacje dotyczące wybranego zamówienia.
+  - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, szczegóły zamówienia są niepoprawne, lub widok zawiera dane innego zamówienia.
+
+## 9. Zmiana statusu zamówienia
+**Opis testu:** Weryfikacja czy system umożliwia firmie kateringowej zmianę statusu wybranego zamówienia.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguj się na konto firmy kateringowej.
+  3. Przejdź do listy zamówień.
+  4. Wybierz zamówienie z listy.
+  5. Zmień status zamówienia na dostępne opcje (np. "W realizacji", "Zrealizowane").
+  6. Zapisz zmiany.
+  7. Sprawdź, czy system poprawnie zaktualizował status zamówienia.
+
+## 10. Anulowanie zamówienia
+**Opis testu:** Weryfikacja czy system umożliwia klientowi anulowanie wybranego zamówienia.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguj się na konto klienta.
+  3. Przejdź do listy zamówień.
+  4. Wybierz zamówienie z listy.
+  5. Kliknij przycisk "Anuluj zamówienie".
+  6. Potwierdź anulowanie zamówienia.
+  7. Sprawdź, czy system poprawnie zmienił status zamówienia na "Anulowane".
+
+- **Miara testu:**
+  - **Pozytywny wynik:** System poprawnie zmienił status zamówienia na "Anulowane" i zmiana jest widoczna na liście zamówień.
+  - **Negatywny wynik:** System nie zmienił statusu zamówienia lub zmiana jest niewidoczna/niespójna w systemie.
+
+- **Miara testu:**
+  - **Pozytywny wynik:** System poprawnie zaktualizował status zamówienia i zmiana jest widoczna na liście zamówień.
+  - **Negatywny wynik:** System nie zmienił statusu zamówienia lub zmiana jest niewidoczna/niespójna w systemie.
+	
+		
