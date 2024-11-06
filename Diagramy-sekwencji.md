@@ -9,6 +9,11 @@
 ### Wyświetlenie szczegółów zamówienia (v1.0.0)
 ![image](https://github.com/user-attachments/assets/608998c8-086b-44de-8e82-f4259a2c69d6)
 
+### Składanie zamówienia (v.1.0.0)
+![image](https://github.com/user-attachments/assets/0da70591-bd5c-4558-8dc0-49e51af680d6)
+![image](https://github.com/user-attachments/assets/2f4e6e04-6fd0-4780-866a-68a1ed6c7168)
+
+
 # Diagramy Firmy Kartingowej
 ## Posiłki
 ### Wyświetlenie listy posiłków (v1.0.0)
