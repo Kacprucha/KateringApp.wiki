@@ -78,6 +78,8 @@
   5. Kliknij przycisk złóż zamówienie.
   6. Uzupełnij formularz zamówienia.
   7. Kliknij przycisk złóż zamówienie.
+  8. Uzupełnij formularz płatności
+  9. Kliknij przycisk "Opłać zamówienie"
 - **Miara testu:**
-  - **Pozytywny wynik:** Użytkownik poprawnie złożył zamówienie.
-  - **Negatywny wynik:** System odmówił złożenia zamówienia.
+  - **Pozytywny wynik:** System poprawnie zapisał zamówienie i przetworzył płatność - zamówienie otrzymało status "Złożone"
+  - **Negatywny wynik:** Składanie zamówienia lub przetwarzanie płatności zakończyło się błędem
