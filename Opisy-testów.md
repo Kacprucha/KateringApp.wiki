@@ -67,7 +67,51 @@
   - **Pozytywny wynik:** Użytkownik został przeniesiony do listy posiłków.
   - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku lub widok nie jest przeznczony dla firmy kateringowej.
 
-## 6. Złożenie zamówienia (klient)
+## 6. Dodanie oferty posiłków 
+**Opis testu:** Weryfikacja czy system umożliwia firmie kateringowawej dodanie nowego posiłku.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy kateringowej.
+  3. Wybierz z kokpitu przycisk oferty posiłków.
+  4. Wciśnij przycisk dodania nowego posiłku.
+  5. Uzupełnienie formularza posiłku.
+  6. Wciśnięcie przycisku zapisu posiłki.
+  7. Sprawdzenie czy na liście posiłków znajduje się stworzony posiłek.
+- **Miara testu:**
+  - **Pozytywny wynik:** Nowy posiłek prawidłowo wyświetla się na liście posiłków.
+  - **Negatywny wynik:** Posiłek nie został utworzony lub został utworzony z błędnymi danymi.
+
+## 7. Modyfikacja oferty posiłków 
+**Opis testu:** Weryfikacja czy system umożliwia firmie kateringowawej modyfikowanie posiłku.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy kateringowej.
+  3. Wybierz z kokpitu przycisk oferty posiłków.
+  4. Wciśnij przycisk modyfikacji posiłku.
+  5. Zmień pola w formularza posiłku.
+  6. Wciśnięcie przycisku zapisu posiłki.
+  7. Sprawdzenie czy na liście posiłków znajduje się zmodyfikowany posiłek.
+- **Miara testu:**
+  - **Pozytywny wynik:** Modyfikowany posiłek prawidłowo wyświetla się na liście posiłków.
+  - **Negatywny wynik:** Posiłek nie został zmodyfikowany lub został zmodyfikowane o błędne dane.
+
+## 8. Usunięcie oferty posiłków 
+**Opis testu:** Weryfikacja czy system umożliwia firmie kateringowawej usunięcie posiłku.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy kateringowej.
+  3. Wybierz z kokpitu przycisk oferty posiłków.
+  4. Wciśnij przycisk usunięcia posiłku.
+  5. Potwierdź swoją decyzję.
+  6. Sprawdzenie czy na liście posiłków nie znajduje się usunięty posiłek.
+- **Miara testu:**
+  - **Pozytywny wynik:** Usunięty posiłek nie wyświetla się na liście posiłków.
+  - **Negatywny wynik:** Usunięty Posiłek pozostał na liście lub został usunięty inny posiłek.
+
+## 9. Złożenie zamówienia (klient)
 **Opis testu:** Weryfikacja czy system umożliwia złożenie zamówienia przez klienta.
 
 - **Kroki:**
@@ -85,7 +129,7 @@
   - **Pozytywny wynik:** System poprawnie zapisał zamówienie i przetworzył płatność - zamówienie otrzymało status "Złożone"
   - **Negatywny wynik:** Składanie zamówienia lub przetwarzanie płatności zakończyło się błędem
 
-## 7. Wyświetlenie listy zamówień (klient i firma kateringowa)
+## 10. Wyświetlenie listy zamówień (klient i firma kateringowa)
 **Opis testu:** Weryfikacja czy system umożliwia klientowi wyświetlenie listy swoich zamówień.
 
 - **Kroki:**
@@ -98,7 +142,7 @@
   - **Pozytywny wynik:** Użytkownik został przeniesiony do listy swoich zamówień i widzi poprawnie wyświetlone zamówienia.
   - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, widok jest pusty pomimo istniejących zamówień, lub widok zawiera zamówienia innych użytkowników.
 
-## 8. Wyświetlenie szczegółów zamówienia (klient i firma kateringowa)
+## 11. Wyświetlenie szczegółów zamówienia (klient i firma kateringowa)
 **Opis testu:** Weryfikacja czy system umożliwia użytkownikowi wyświetlenie szczegółów wybranego zamówienia.
 
 - **Kroki:**
@@ -112,7 +156,7 @@
   - **Pozytywny wynik:** Użytkownik został przeniesiony do widoku szczegółów zamówienia i widzi poprawnie wyświetlone informacje dotyczące wybranego zamówienia.
   - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, szczegóły zamówienia są niepoprawne, lub widok zawiera dane innego zamówienia.
 
-## 9. Zmiana statusu zamówienia
+## 12. Zmiana statusu zamówienia
 **Opis testu:** Weryfikacja czy system umożliwia firmie kateringowej zmianę statusu wybranego zamówienia.
 
 - **Kroki:**
@@ -124,7 +168,7 @@
   6. Zapisz zmiany.
   7. Sprawdź, czy system poprawnie zaktualizował status zamówienia.
 
-## 10. Anulowanie zamówienia
+## 13. Anulowanie zamówienia
 **Opis testu:** Weryfikacja czy system umożliwia klientowi anulowanie wybranego zamówienia.
 
 - **Kroki:**
