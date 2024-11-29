@@ -9,4 +9,6 @@
 - w koljenym sprincie realizacja przypadków użycia z koszykiem po stronie klienta i statystykami po stronie firmy kateringwej
 
 # 29.11.2024
-Problemy w trakcie testów na frontendzie -> dodanie waluty w widoku posiłków, brak wyświetlania listy składników w oknie utworzenia / edycji posiłków
+Problemy w trakcie testów na frontendzie
+- dodanie waluty w widoku formularzu dodania posiłku
+- brak wyświetlania listy składników w oknie utworzenia / edycji posiłków
