@@ -41,25 +41,7 @@
   - **Pozytywny wynik:** Użytkownik został przeniesiony do listy posiłków.
   - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku lub widok nie jest przeznczony dla klienta.
 
-### 4. Złożenie zamówienia
-**Opis testu:** Weryfikacja czy system umożliwia złożenie zamówienia przez klienta.
-
-- **Kroki:**
-  1. Wejdź na stronę kokpitu.
-  2. Zaloguje się na konto klienta.
-  3. Przejdź do listy posiłków.
-  4. Wybierz posiłek z listy.
-  5. Kliknij przycisk złóż zamówienie.
-  6. Uzupełnij formularz zamówienia.
-  7. Kliknij przycisk złóż zamówienie.
-  8. Uzupełnij formularz płatności
-  9. Kliknij przycisk "Opłać zamówienie"
-  10. Sprawdź status zamówienia
-- **Miara testu:**
-  - **Pozytywny wynik:** System poprawnie zapisał zamówienie i przetworzył płatność - zamówienie otrzymało status "Złożone"
-  - **Negatywny wynik:** Składanie zamówienia lub przetwarzanie płatności zakończyło się błędem
-
-### 5. Wyświetlenie listy zamówień klienta
+### 4. Wyświetlenie listy zamówień klienta
 **Opis testu:** Weryfikacja czy system umożliwia klientowi wyświetlenie listy swoich zamówień.
 
 - **Kroki:**
@@ -70,42 +52,7 @@
 
 - **Miara testu:**
   - **Pozytywny wynik:** Użytkownik został przeniesiony do listy swoich zamówień i widzi poprawnie wyświetlone zamówienia.
-  - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, widok jest pusty pomimo istniejących zamówień, lub widok zawiera zamówienia innych użytkowników.
-
-### 6. Wyświetlenie szczegółów zamówienia klienta
-**Opis testu:** Weryfikacja czy system umożliwia użytkownikowi wyświetlenie szczegółów wybranego zamówienia.
-
-- **Kroki:**
-  1. Wejdź na stronę kokpitu.
-  2. Zaloguj się na konto klienta.
-  3. Przejdź do listy zamówień.
-  4. Wybierz zamówienie z listy.
-  5. Sprawdź, czy system wyświetlił szczegóły odpowiedniego zamówienia.
-
-- **Miara testu:**
-  - **Pozytywny wynik:** Użytkownik został przeniesiony do widoku szczegółów zamówienia i widzi poprawnie wyświetlone informacje dotyczące wybranego zamówienia.
-  - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, szczegóły zamówienia są niepoprawne, lub widok zawiera dane innego zamówienia.
-
-### 7. Anulowanie zamówienia
-**Opis testu:** Weryfikacja czy system umożliwia klientowi anulowanie wybranego zamówienia.
-
-- **Kroki:**
-  1. Wejdź na stronę kokpitu.
-  2. Zaloguj się na konto klienta.
-  3. Przejdź do listy zamówień.
-  4. Wybierz zamówienie z listy.
-  5. Kliknij przycisk "Anuluj zamówienie".
-  6. Potwierdź anulowanie zamówienia.
-  7. Sprawdź, czy system poprawnie zmienił status zamówienia na "Anulowane".
-
-- **Miara testu:**
-  - **Pozytywny wynik:** System poprawnie zmienił status zamówienia na "Anulowane" i zmiana jest widoczna na liście zamówień.
-  - **Negatywny wynik:** System nie zmienił statusu zamówienia lub zmiana jest niewidoczna/niespójna w systemie.
-
-- **Miara testu:**
-  - **Pozytywny wynik:** System poprawnie zaktualizował status zamówienia i zmiana jest widoczna na liście zamówień.
-  - **Negatywny wynik:** System nie zmienił statusu zamówienia lub zmiana jest niewidoczna/niespójna w systemie.
-	
+  - **Negatywny wynik:** Użytkownik nie został przeniesiony do nowego widoku, widok jest pusty pomimo istniejących zamówień, lub widok zawiera zamówienia innych użytkowników.	
 
 ## Testy dla roli firmy kateringowej
 ### 1. Rejestracja firmy kateringowej
