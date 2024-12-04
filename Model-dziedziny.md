@@ -1,5 +1,5 @@
-## Aktorzy (v 1.0.0)
-![image](https://github.com/user-attachments/assets/85095a1b-c985-47cf-b6be-301a973d2d2e)
+## Aktorzy (v 2.0.0)
+![image](https://github.com/user-attachments/assets/088036c3-1d62-4bc1-ad7f-e56140bd37ff)
 
 ## Słownik (v 1.0.1)
 ![image](https://github.com/user-attachments/assets/cd94b182-c75c-4b72-a3e0-16f3f6acafea)
