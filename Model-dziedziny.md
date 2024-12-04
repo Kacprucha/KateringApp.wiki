@@ -4,5 +4,5 @@
 ## Słownik (v 1.0.1)
 ![image](https://github.com/user-attachments/assets/cd94b182-c75c-4b72-a3e0-16f3f6acafea)
 
-## Obiekty transferu danych (v 1.0.0)
-![image](https://github.com/user-attachments/assets/5937fc8e-4969-4098-9884-c2879b6f723a)
+## Obiekty transferu danych (v 2.0.0)
+![image](https://github.com/user-attachments/assets/bf119cda-29df-4805-b5ab-947a23b59c32)
