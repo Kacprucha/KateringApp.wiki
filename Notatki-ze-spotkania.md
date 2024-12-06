@@ -12,3 +12,6 @@
 Problemy w trakcie testów na frontendzie
 - dodanie waluty w widoku formularzu dodania posiłku
 - brak wyświetlania listy składników w oknie utworzenia / edycji posiłków
+
+# 6.12.2024
+- dodać do rejestracji użytkownika imię, nazwisko, adres, dane kontaktowe -> dodanie i edycja w ekranie profilu
