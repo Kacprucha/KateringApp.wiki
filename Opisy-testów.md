@@ -164,3 +164,134 @@
   5. Zmień status zamówienia na dostępne opcje (np. "W realizacji", "Zrealizowane").
   6. Zapisz zmiany.
   7. Sprawdź, czy system poprawnie zaktualizował status zamówienia.
+
+# Iteracja II
+## Testy dla roli klienta
+### 1. Uzupełnienie danych klienta
+**Opis testu:** Weryfikacja czy system pozwala na uzupełnienie danych klienta.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto klienta.
+  3. Z paska menu wybierz opcje 'Profil'.
+  4. Uzupełnij interesujące pola.
+  5. Wciśnij przycisk zapisz.
+  6. Przeładuj stronę.
+  7. Sprawdź czy system wyświetlił widok profilu z wpisanymi danymi.
+- **Miara testu:**
+  - **Pozytywny wynik:** System po przeładowaniu strony wyświetla formularz profilu z wprowadzonymi przez użytkownika danymi.
+  - **Negatywny wynik:** System wyświetla pusty formularz lub wyświetla dane nie zgodne z podanymi przez użytkownika.
+
+### 2. Zobaczenie stanu koszyka
+**Opis testu:** Weryfikacja czy system umożliwia wyświetlenie koszyka klienta.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto klienta.
+  3. Wybierz z panelu górnego przycisk koszyka.
+  4. Sprawdź czy system prawidłowo wyświetlił koszyk zamówień.
+- **Miara testu:**
+  - **Pozytywny wynik:** Użytkownik wyświetlił koszyk ze swoimi zamówieniami.
+  - **Negatywny wynik:** Koszyk nie został wyświetlony lub widok pokazuje dane nie powiązane z tym klientem.
+
+### 3. Zmiana ilości produktów w zamówieniu z poziomu widoku koszyka
+**Opis testu:** Weryfikacja czy system umożliwia zmianę liczbę ilości zamówionych posiłków przez użytkownika z poziomu widoku koszyka.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto klienta.
+  3. Wybierz z panelu górnego przycisk koszyka.
+  4. Wciśnij przycisk '+' przy wybranym posiłku.
+  5. Wciśnij przycisk '-' przy wybranym posiłku.
+  6. Sprawdź czy system prawidłowo zmodyfikował ilość posiłków w koszyku.
+- **Miara testu:**
+  - **Pozytywny wynik:** System prawidłowo zmodyfikował ilość wybranych produktów.
+  - **Negatywny wynik:** System nie zmodyfikował wartości, zmodyfikował wartość złego produktu, zmodyfikował wartość o nie właściwą ilość.
+
+### 4. Zapisywanie stanu koszyka
+**Opis testu:** Weryfikacja czy system zapisuje stan koszyka po stronie przeglądarki.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto klienta.
+  3. Wybierz z panelu górnego przycisk koszyka.
+  4. Załaduj ponownie stronę.
+  5. Wybierz z panelu górnego przycisk koszyka.
+  6. Sprawdź czy system wyświetlił stan koszyka taki jak poprzednio.
+- **Miara testu:**
+  - **Pozytywny wynik:** System po załadowaniu strony wyświetla ten sam stan koszyka co przed załadowaniem.
+  - **Negatywny wynik:** System wyświetla niezgodny stan koszyka z pierwotnym stanem.
+
+### 5. Złożenie zamówienia
+**Opis testu:** Weryfikacja czy system pozwala na złożenie zamówienia.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto klienta.
+  3. Wybierz z panelu górnego przycisk koszyka.
+  4. Wciśnij przycisk 'Order'.
+  5. Sprawdź czy system wyświetlił formularz składania zamówienia.
+- **Miara testu:**
+  - **Pozytywny wynik:** System wyświetla formularz składania zamówienia z uzupełnionymi polami wedle wypełnionych danych.
+  - **Negatywny wynik:** System nie wyświetla formularza lub nie uzupełnia danych klienta.
+
+### 6. Opłacenie zamówienia
+**Opis testu:** Weryfikacja czy system pozwala na opłacenie zamówienia.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto klienta.
+  3. Złóż zamówienia.
+  4. Wciśnij przycisk 'Go to payment form' 
+  5. W formularzu płatności wciśnij przycisk 'Pay'
+- **Miara testu:**
+  - **Pozytywny wynik:** W przypadku gdy płatność powiedzie się koszyk powinien być pusty a status zamówienia powinien się odpowiednio zmienić. W przypadku nie powodzenia płatności użytkownik ma możliwość ponownie opłacić zamówienia. 
+  - **Negatywny wynik:** System po prawidłowej płatności dalej wyświetla zawartość koszyka lub status zamówienia zmienił się na nie prawidłowy, a w przypadku nie właściwej płatności nie pozwala na powtórzenie płatności.
+
+## Testy dla roli firmy kateringowej
+### 1. Wyświetlenie zamówień przypisanych do firmy kateringowej
+**Opis testu:** Weryfikacja czy system pozwala na wyświetlenie zamówień powiązanych z firmą kateringową.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy.
+  3. Wybierz z panelu górnego przycisk zamówień.
+  4. Sprawdź czy system wyświetlił prawidłowe zamówienia.
+- **Miara testu:**
+  - **Pozytywny wynik:** System wyświetla zamówienia powiązane z daną firmą.
+  - **Negatywny wynik:** System nie wyświetla żadnych zamówień lub zamówienia nie powiązane z firmą.
+
+### 2. Zmiana statusu zamówienia
+**Opis testu:** Weryfikacja czy system pozwala na zmianę statusu zamówienia zgodnie z maszyną stanów.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy.
+  3. Wybierz z panelu górnego przycisk zamówień.
+  4. Zmień status zamówienia.
+- **Miara testu:**
+  - **Pozytywny wynik:** System zmienia stany zamówień wedle maszyny stanów.
+  - **Negatywny wynik:** System nie zmienia stanów zamówień lub nie stosuje się do maszyny stanów.
+
+### 3. Wyświetlenie statystyk firmy
+**Opis testu:** Weryfikacja czy system pozwala na wyświetlenie widoku statystyk.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy.
+  3. Wybierz z panelu górnego przycisk statystyk sprzedaży.
+- **Miara testu:**
+  - **Pozytywny wynik:** System wyświetla widok statystyk sprzedaży zawierający wykres wartości sprzedaży oraz zestawienie posiłków.
+  - **Negatywny wynik:** System wyświetla widoku lub brakuje jednego lub obydwu komponentów.
+
+### 4. Zmiana okresu wyświetlania statystyk firmy
+**Opis testu:** Weryfikacja czy system pozwala na zmianę okresu w jakim mają się pokazać statystyki.
+
+- **Kroki:**
+  1. Wejdź na stronę kokpitu.
+  2. Zaloguje się na konto firmy.
+  3. Wybierz z panelu górnego przycisk statystyk sprzedaży.
+  4. Zmień okres wyświetlania statystyk
+- **Miara testu:**
+  - **Pozytywny wynik:** System wyświetla widok statystyk w odpowiednim przedziale czasu.
+  - **Negatywny wynik:** Wyświetlany widok nie uległ zmianie lub wyświetlany okres nie zgadza się z wybranym przez użytkownika.
