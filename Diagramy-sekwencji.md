@@ -41,6 +41,87 @@
 ### Zmiana statusu zamówienia (v1.0.0)
 ![image](https://github.com/user-attachments/assets/e6924dab-da90-427c-bc4c-21d3f5671457)
 
+## Koszyk
+### Zobaczenie stanu koszyka
+```mermaid
+sequenceDiagram
+    participant Client as Klient
+    participant CockpitUI as Cockpit UI
+    participant CartUI as Koszyk UI
+    participant LogicController as Logic Controller
+    participant CartManager as Cart Manager
+    participant CartRepository as Cart Repository
+
+    Client ->> CockpitUI: onEvent('CartSelected')
+    CockpitUI ->> CartUI: showCartWindow()
+    CartUI ->> LogicController: getCart()
+    LogicController ->> CartManager: getCart()
+    CartManager ->> CartRepository: findCart()
+    CartRepository -->> CartManager: CartDTO
+    CartManager -->> LogicController: CartDTO
+    LogicController -->> CartUI: CartDTO
+    CartUI ->> CartUI: showWindow() : CartDTO
+```
+
+### Zmiana ilości produktów w zamówieniu z poziomu widoku koszyka
+```mermaid
+sequenceDiagram
+    participant Client as Klient
+    participant CartUI as Koszyk UI
+    participant LogicController as Logic Controller
+    participant CartManager as Cart Manager
+    participant CartRepository as Cart Repository
+
+    Client ->> CartUI: onEvent('IncreaseQuantity')
+    CartUI ->> LogicController: updateCartItemQuantity(ItemDTO, +1)
+    LogicController ->> CartManager: updateCartItemQuantity(ItemDTO, +1)
+    CartManager ->> CartRepository: saveCart(CartDTO)
+    CartRepository -->> CartManager: CartDTO
+    CartManager -->> LogicController: CartDTO
+    LogicController -->> CartUI: CartDTO
+    CartUI ->> CartUI: showWindow() : CartDTO
+
+    Client ->> CartUI: onEvent('DecreaseQuantity')
+    CartUI ->> LogicController: updateCartItemQuantity(ItemDTO, -1)
+    LogicController ->> CartManager: updateCartItemQuantity(ItemDTO, -1)
+    CartManager ->> CartRepository: saveCart(CartDTO)
+    CartRepository -->> CartManager: CartDTO
+    CartManager -->> LogicController: CartDTO
+    LogicController -->> CartUI: CartDTO
+    CartUI ->> CartUI: showWindow() : CartDTO
+```
+
+### Zapisywanie stanu koszyka
+```mermaid
+sequenceDiagram
+    participant Client as Klient
+    participant CockpitUI as Cockpit UI
+    participant CartUI as Koszyk UI
+    participant LogicController as Logic Controller
+    participant CartManager as Cart Manager
+    participant CartRepository as Cart Repository
+
+    Client ->> CockpitUI: onEvent('CartSelected')
+    CockpitUI ->> CartUI: showCartWindow()
+    CartUI ->> LogicController: getCart()
+    LogicController ->> CartManager: getCart()
+    CartManager ->> CartRepository: findCart()
+    CartRepository -->> CartManager: CartDTO
+    CartManager -->> LogicController: CartDTO
+    LogicController -->> CartUI: CartDTO
+    CartUI ->> CartUI: showWindow() : CartDTO
+
+    Client ->> CockpitUI: onEvent('PageReload')
+    CockpitUI ->> CartUI: showCartWindow()
+    CartUI ->> LogicController: getCart()
+    LogicController ->> CartManager: getCart()
+    CartManager ->> CartRepository: findCart()
+    CartRepository -->> CartManager: CartDTO
+    CartManager -->> LogicController: CartDTO
+    LogicController -->> CartUI: CartDTO
+    CartUI ->> CartUI: showWindow() : CartDTO
+```
+
 
 
 
