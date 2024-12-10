@@ -143,6 +143,38 @@ sequenceDiagram
     CartUI ->> CartUI: showWindow() : CartDTO
 ```
 
+### Zmian danych użytkownika
+```mermaid
+sequenceDiagram
+    participant Client as Klient
+    participant CockpitUI as Cockpit UI
+    participant ProfilUI as Profil UI
+    participant LogicController as Logic Controller
+    participant UserManager as User Manager
+    participant UserRepository as User Repository
+
+    Client ->> CockpitUI: onEvent('ProfileSelected')
+    CockpitUI ->> ProfilUI: showProfileWindow()
+    ProfilUI ->> LogicController: getUser()
+    LogicController ->> UserManager: getUser()
+    UserManager ->> UserRepository: findUser()
+    UserRepository -->> UserManager: UserDTO
+    UserManager -->> LogicController: UserDTO
+    LogicController -->> ProfilUI: UserDTO
+    ProfilUI ->> ProfilUI: showWindow() : UserDTO
+
+    Client ->> ProfilUI: onEvent('ChangeField')
+    ProfilUI ->> ProfilUI: updateField()
+
+    Client ->> ProfilUI: onEvent('SaveChanges')
+    ProfilUI ->> LogicController: updateUser(UserDTO)
+    LogicController ->> UserManager: updateUser(UserDTO)
+    UserManager ->> UserRepository: updateUser(UserDTO)
+    UserRepository -->> UserManager: result:bool
+    UserManager -->> LogicController: result:bool
+    LogicController -->> ProfilUI: result:bool
+    ProfilUI ->> ProfilUI: showSaveResult()
+```
 
 
 # Diagramy Firmy Kartingowej
