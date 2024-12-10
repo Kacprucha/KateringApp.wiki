@@ -9,7 +9,7 @@
 ### Wyświetlenie szczegółów zamówienia (v1.0.0)
 ![image](https://github.com/user-attachments/assets/608998c8-086b-44de-8e82-f4259a2c69d6)
 
-### Złożenie zamówienia v1.0.1
+### Złożenie zamówienia (v1.0.1)
 ```mermaid
 sequenceDiagram
     participant User as Klient
@@ -31,7 +31,7 @@ sequenceDiagram
     OrderUI ->> OrderUI: showOrderForm() : Result/Status
 ```
 
-### Opłacenie zamówienia
+### Opłacenie zamówienia (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant User as Klient
@@ -63,7 +63,7 @@ sequenceDiagram
 ```
 
 ## Koszyk
-### Zobaczenie stanu koszyka
+### Zobaczenie stanu koszyka (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant Client as Klient
@@ -84,7 +84,7 @@ sequenceDiagram
     CartUI ->> CartUI: showWindow() : CartDTO
 ```
 
-### Zmiana ilości produktów w zamówieniu z poziomu widoku koszyka
+### Zmiana ilości produktów w zamówieniu z poziomu widoku koszyka (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant Client as Klient
@@ -112,7 +112,7 @@ sequenceDiagram
     CartUI ->> CartUI: showWindow() : CartDTO
 ```
 
-### Zapisywanie stanu koszyka
+### Zapisywanie stanu koszyka (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant Client as Klient
@@ -143,7 +143,7 @@ sequenceDiagram
     CartUI ->> CartUI: showWindow() : CartDTO
 ```
 
-### Zmian danych użytkownika
+### Zmian danych użytkownika (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant Client as Klient
@@ -205,7 +205,7 @@ sequenceDiagram
 ![image](https://github.com/user-attachments/assets/e6924dab-da90-427c-bc4c-21d3f5671457)
 
 ## Statystyki
-### Wyświetlenie statystyk firmy
+### Wyświetlenie statystyk firmy (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant FirmaKateringowa as Firma Kateringowa
@@ -226,7 +226,7 @@ sequenceDiagram
     StatisticsUI ->> StatisticsUI: showSalesChart() and showSalesSummary()
 ```
 
-## Zmiana okresu wyświetlania statystyk firmy
+## Zmiana okresu wyświetlania statystyk firmy (v1.0.0)
 ```mermaid
 sequenceDiagram
     participant FirmaKateringowa as Firma Kateringowa
