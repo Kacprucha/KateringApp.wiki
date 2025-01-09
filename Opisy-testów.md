@@ -173,7 +173,7 @@
 - **Kroki:**
   1. Wejdź na stronę kokpitu.
   2. Zaloguje się na konto klienta.
-  3. Z paska menu wybierz opcje 'Profil'.
+  3. Z paska menu wybierz opcje 'Profile'.
   4. Uzupełnij interesujące pola.
   5. Wciśnij przycisk zapisz.
   6. Przeładuj stronę.
@@ -242,8 +242,8 @@
   1. Wejdź na stronę kokpitu.
   2. Zaloguje się na konto klienta.
   3. Złóż zamówienia.
-  4. Wciśnij przycisk 'Go to payment form' 
-  5. W formularzu płatności wciśnij przycisk 'Pay'
+  4. Wciśnij przycisk 'Go to summary' 
+  5. W formularzu płatności wciśnij przycisk 'Proceed to Checkout'
 - **Miara testu:**
   - **Pozytywny wynik:** W przypadku gdy płatność powiedzie się koszyk powinien być pusty a status zamówienia powinien się odpowiednio zmienić. W przypadku nie powodzenia płatności użytkownik ma możliwość ponownie opłacić zamówienia. 
   - **Negatywny wynik:** System po prawidłowej płatności dalej wyświetla zawartość koszyka lub status zamówienia zmienił się na nie prawidłowy, a w przypadku nie właściwej płatności nie pozwala na powtórzenie płatności.
