@@ -7,6 +7,8 @@ DaisyUi?
 
 Keycloak-client
 
+ChartJS
+
 # Backend
 Spring Boot
 
